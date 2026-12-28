@@ -107,7 +107,7 @@ export function NavbarMobile({ navItems = [] }: { navItems?: SiteNavItem[] }) {
                       onClick={() => setOpen(false)}
                       className={cn(
                         "block rounded-md px-3 py-3 text-sm font-medium text-(--fcps-text) hover:bg-(--fcps-bg-soft) hover:text-(--fcps-primary)",
-                        item.href === '/dashboard' && "mt-2 border border-(--fcps-primary-light) bg-(--fcps-bg-soft) text-(--fcps-primary) font-semibold hover:bg-(--fcps-primary) hover:text-white"
+                        (item.href === '/dashboard' || item.href.endsWith('/auth/signin')) && "mt-2 border border-(--fcps-primary)/30 bg-gradient-to-l from-[#142B45] to-[#286B91] text-white font-semibold hover:opacity-95 hover:text-white"
                       )}
                     >
                       {item.label}

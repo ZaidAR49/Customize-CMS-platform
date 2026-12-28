@@ -14,6 +14,7 @@
       "slide3Subtitle": "We deliver accessible, engaging, and innovative learning experiences built for your ambitions.",
       "learnAboutUs": "Learn About Us",
       "contactUs": "Contact Us",
+      "tryDashboard": "Try Admin Demo",
       "sliderTitle": "OFOQ Academy"
     },
     "targetSectors": {
@@ -152,6 +153,7 @@
     "about": "About Us",
     "contact": "Contact Us",
     "dashboard": "Dashboard",
+    "demoDashboard": "Try Dashboard",
     "societyName": "OFOQ Academy",
     "societyNameShort": "OFOQ",
     "demoBadge": "Demo",
@@ -221,6 +223,9 @@
     "welcomeBack": "Welcome Back",
     "signInPrompt": "Please sign in to access the dashboard.",
     "continueWithGoogle": "Continue with Google",
+    "tryDemoViewer": "Try Demo Dashboard (Read-Only)",
+    "demoViewerHint": "Instant one-click access as a Demo Viewer — no Google account needed, no data changes allowed.",
+    "orDivider": "or",
     "adminsOnly": "This page is dedicated only to OFOQ Academy administrators and editors.",
     "unauthorized": {
       "title": "Access Denied",
@@ -261,6 +266,8 @@
   "dashboardNav": {
     "headerTitle": "Dashboard",
     "headerSubtitle": "Content Management",
+    "demoViewerLabel": "Demo Viewer (Read-Only)",
+    "demoBanner": "Demo Viewer Mode (Read-Only) — Feel free to explore every dashboard page and analytics chart. Editing and deleting data are disabled.",
     "overview": "Dashboard",
     "posts": "Posts",
     "gallery": "Gallery",

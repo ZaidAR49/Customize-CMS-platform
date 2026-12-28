@@ -1,9 +1,9 @@
 'use client'
 
 import { useState, useEffect, useCallback, useRef } from 'react'
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { ChevronLeft, ChevronRight, LayoutDashboard } from 'lucide-react'
 import { cn } from '@/lib/utils'
-import { useTranslations } from 'next-intl'
+import { useTranslations, useLocale } from 'next-intl'
 
 /** Height bounds so the slider never gets too short or too tall */
 const MIN_HEIGHT = 360
@@ -17,6 +17,8 @@ interface HeroSliderProps {
 
 export function HeroSlider({ slides = [] }: HeroSliderProps) {
   const t = useTranslations('homePage.heroSlider')
+  const locale = useLocale()
+  const isDemoMode = process.env.NEXT_PUBLIC_DEMO_MODE === 'true'
 
   const fallbackSlides = [
     {
@@ -147,19 +149,28 @@ export function HeroSlider({ slides = [] }: HeroSliderProps) {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-tight">
                 {t('sliderTitle')}
               </h1>
-              <div className="flex gap-4 justify-center">
+              <div className="flex flex-wrap gap-3 justify-center">
                 <a
-                  href="/about"
+                  href={`/${locale}/about`}
                   className="rounded-lg bg-white px-6 py-3 text-sm font-bold text-(--fcps-primary-dark) transition-all hover:bg-white/90 hover:scale-105 shadow-lg"
                 >
                   {t('learnAboutUs')}
                 </a>
                 <a
-                  href="/contact"
+                  href={`/${locale}/contact`}
                   className="rounded-lg border-2 border-white px-6 py-3 text-sm font-bold text-white transition-all hover:bg-white/10 hover:scale-105"
                 >
                   {t('contactUs')}
                 </a>
+                {isDemoMode && (
+                  <a
+                    href={`/${locale}/auth/signin`}
+                    className="inline-flex items-center gap-2 rounded-lg bg-[#F29D49] px-6 py-3 text-sm font-bold text-[#142B45] transition-all hover:bg-[#f5ab62] hover:scale-105 shadow-lg"
+                  >
+                    <LayoutDashboard className="h-4 w-4" />
+                    {t('tryDashboard')}
+                  </a>
+                )}
               </div>
             </div>
           </div>
@@ -214,7 +225,7 @@ export function HeroSlider({ slides = [] }: HeroSliderProps) {
                 </p>
                 <div
                   className={cn(
-                    'flex gap-4 justify-center transition-all duration-700',
+                    'flex flex-wrap gap-3 justify-center transition-all duration-700',
                     index === currentSlide
                       ? 'translate-y-0 opacity-100'
                       : 'translate-y-8 opacity-0',
@@ -222,17 +233,26 @@ export function HeroSlider({ slides = [] }: HeroSliderProps) {
                   style={{ transitionDelay: '600ms' }}
                 >
                   <a
-                    href="/about"
+                    href={`/${locale}/about`}
                     className="rounded-lg bg-white px-6 py-3 text-sm font-bold text-(--fcps-primary-dark) transition-all hover:bg-white/90 hover:scale-105 shadow-lg"
                   >
                     {t('learnAboutUs')}
                   </a>
                   <a
-                    href="/contact"
+                    href={`/${locale}/contact`}
                     className="rounded-lg border-2 border-white px-6 py-3 text-sm font-bold text-white transition-all hover:bg-white/10 hover:scale-105"
                   >
                     {t('contactUs')}
                   </a>
+                  {isDemoMode && (
+                    <a
+                      href={`/${locale}/auth/signin`}
+                      className="inline-flex items-center gap-2 rounded-lg bg-[#F29D49] px-6 py-3 text-sm font-bold text-[#142B45] transition-all hover:bg-[#f5ab62] hover:scale-105 shadow-lg"
+                    >
+                      <LayoutDashboard className="h-4 w-4" />
+                      {t('tryDashboard')}
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

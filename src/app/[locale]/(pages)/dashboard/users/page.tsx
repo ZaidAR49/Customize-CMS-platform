@@ -14,12 +14,19 @@ export default async function DashboardUsersPage({ params }: { params: Promise<{
   const { locale } = await params
   const session = await getServerSession(authOptions)
   const isAdmin = session?.user?.role === 'admin'
+  const isDemo = Boolean(session?.user?.isDemo)
   const currentUserId = session?.user?.id ?? ''
   const t = await getTranslations({ locale, namespace: 'dashboardUsers' })
 
   let users: Awaited<ReturnType<typeof usersService.getAllUsers>> = []
   try {
     users = await usersService.getAllUsers()
+    if (isDemo) {
+      users = users.map((u, idx) => ({
+        ...u,
+        email: `member${idx + 1}@ofoq-academy.example`,
+      }))
+    }
   } catch {
     users = []
   }

@@ -1,7 +1,7 @@
 'use server'
 
 import { v2 as cloudinary } from 'cloudinary';
-import { requireAuth } from '@/lib/auth';
+import { requireAuth, requireEditor } from '@/lib/auth';
 cloudinary.config({
     cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
     api_key: process.env.CLOUDINARY_API_KEY,
@@ -13,7 +13,7 @@ interface fetchImageParams {
 }
 
 export async function signin() {
-    await requireAuth();
+    await requireEditor();
     const timestamp = Math.round(new Date().getTime() / 1000);
     const allowed_formats = 'jpg,png,jpeg';
     const params_to_sign = {
@@ -53,7 +53,7 @@ export async function uploadImage(file: string, subfolder?: string): Promise<str
 }
 
 export async function DeleteImages(imageIds: string[]) {
-    await requireAuth();
+    await requireEditor();
     if (!imageIds.length) {
         return { success: true, deleted: [] as string[], failed: [] as string[] };
     }

@@ -6,7 +6,7 @@ import { useSession } from 'next-auth/react'
 import { useScrollTop } from '@/hooks/useScrollTop'
 import { useMediaQuery } from '@/hooks/useMediaQuery'
 import { NavbarMobile } from './NavbarMobile'
-import { ChevronDown } from 'lucide-react'
+import { ChevronDown, LayoutDashboard } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import Image from 'next/image'
 import { LanguageSwitcher } from './LanguageSwitcher'
@@ -40,10 +40,15 @@ export function Navbar({ programs = [], centers = [] }: { programs?: Post[], cen
     { label: t('contact'), href: '/contact' },
   ], [programs, centers, t, locale])
 
+  const isDemoMode = process.env.NEXT_PUBLIC_DEMO_MODE === 'true'
+
   const navItems = useMemo(
     () => (session?.user ? [...dynamicSiteNavItems, { label: t('dashboard'), href: '/dashboard' }] : dynamicSiteNavItems),
     [session?.user, dynamicSiteNavItems, t]
   )
+
+  const ctaHref = session?.user ? '/dashboard' : (isDemoMode ? `/${locale}/auth/signin` : null)
+  const ctaLabel = session?.user ? t('dashboard') : t('demoDashboard')
 
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
@@ -57,7 +62,12 @@ export function Navbar({ programs = [], centers = [] }: { programs?: Post[], cen
     }
   }, [])
 
-  if (isMobile) return <NavbarMobile navItems={navItems} />
+  if (isMobile) {
+    const mobileItems = ctaHref && !session?.user
+      ? [...navItems, { label: ctaLabel, href: ctaHref }]
+      : navItems
+    return <NavbarMobile navItems={mobileItems} />
+  }
 
   return (
     <header
@@ -127,6 +137,16 @@ export function Navbar({ programs = [], centers = [] }: { programs?: Post[], cen
           ))}
 
           </nav>
+
+          {ctaHref && !session?.user && (
+            <Link
+              href={ctaHref}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-gradient-to-l from-[#142B45] to-[#286B91] px-3.5 py-2 text-sm font-semibold text-white shadow-sm transition-all hover:opacity-95 hover:shadow whitespace-nowrap"
+            >
+              <LayoutDashboard className="h-4 w-4 text-[#F29D49]" />
+              {ctaLabel}
+            </Link>
+          )}
   
           {/* Language Switcher */}
           <LanguageSwitcher />

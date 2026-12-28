@@ -2,7 +2,17 @@ import type { NextAuthOptions } from 'next-auth'
 import type { Session } from 'next-auth'
 import { getServerSession } from 'next-auth'
 import GoogleProvider from 'next-auth/providers/google'
+import CredentialsProvider from 'next-auth/providers/credentials'
 import { usersService } from '@/lib/services/users.service'
+
+const DEMO_VIEWER_USER = {
+  id: 'demo-viewer',
+  name: 'Demo Viewer',
+  email: 'demo-viewer@ofoq-academy.example',
+  image: '',
+  role: 'viewer',
+  isDemo: true,
+}
 
 export const authOptions: NextAuthOptions = {
   providers: [
@@ -10,9 +20,26 @@ export const authOptions: NextAuthOptions = {
       clientId: process.env.GOOGLE_CLIENT_ID!,
       clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
     }),
+    ...(process.env.DEMO_MODE === 'true'
+      ? [
+          CredentialsProvider({
+            id: 'demo',
+            name: 'Demo Viewer',
+            credentials: {},
+            async authorize() {
+              if (process.env.DEMO_MODE !== 'true') return null
+              return DEMO_VIEWER_USER
+            },
+          }),
+        ]
+      : []),
   ],
   callbacks: {
-    async signIn({ user }) {
+    async signIn({ user, account }) {
+      if (account?.provider === 'demo' && user?.isDemo) {
+        return process.env.DEMO_MODE === 'true'
+      }
+
       try {
         // Use the service layer directly — NOT server actions.
         // Server actions call getServerSession() internally, which
@@ -49,12 +76,22 @@ export const authOptions: NextAuthOptions = {
       }
     },
 
-    async jwt({ token }) {
+    async jwt({ token, user }) {
+      if (user?.isDemo || token.isDemo) {
+        token.sub = DEMO_VIEWER_USER.id
+        token.name = DEMO_VIEWER_USER.name
+        token.email = DEMO_VIEWER_USER.email
+        token.role = 'viewer'
+        token.isDemo = true
+        return token
+      }
+
       // Use the service layer directly to avoid infinite recursion
       const dbUser = await usersService.getUserByEmail(token.email!)
       if (dbUser) {
         token.sub = dbUser.id
         token.role = dbUser.role
+        token.isDemo = false
       }
       return token
     },
@@ -63,6 +100,7 @@ export const authOptions: NextAuthOptions = {
       if (session.user) {
         session.user.id = token.sub!
         session.user.role = token.role as string
+        session.user.isDemo = Boolean(token.isDemo)
       }
       return session
     },

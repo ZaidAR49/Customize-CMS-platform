@@ -13,11 +13,15 @@ export async function Footer() {
   const navT = await getTranslations('nav')
   const locale = await getLocale()
 
+  const isDemoMode =
+    process.env.DEMO_MODE === 'true' || process.env.NEXT_PUBLIC_DEMO_MODE === 'true'
+
   const quickLinks = [
-    { label: navT('home'), href: '/' },
-    { label: navT('about'), href: '/about' },
-    { label: navT('news'), href: '/news' },
-    { label: navT('contact'), href: '/contact' },
+    { label: navT('home'), href: `/${locale}` },
+    { label: navT('about'), href: `/${locale}/about` },
+    { label: navT('news'), href: `/${locale}/news` },
+    { label: navT('contact'), href: `/${locale}/contact` },
+    ...(isDemoMode ? [{ label: navT('demoDashboard'), href: `/${locale}/auth/signin` }] : []),
   ]
 
   // Safely extract social URLs from JSONB

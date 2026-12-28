@@ -3,16 +3,25 @@
 import { signIn } from 'next-auth/react'
 import { useState } from 'react'
 import { FaGoogle } from 'react-icons/fa6'
+import { Eye } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useTranslations } from 'next-intl'
 
+const DEMO_ENABLED = process.env.NEXT_PUBLIC_DEMO_MODE === 'true'
+
 export default function SignInPage() {
-  const [isLoading, setIsLoading] = useState(false)
+  const [loadingProvider, setLoadingProvider] = useState<'google' | 'demo' | null>(null)
   const t = useTranslations('authPage')
+  const isLoading = loadingProvider !== null
 
   const handleGoogleSignIn = async () => {
-    setIsLoading(true)
+    setLoadingProvider('google')
     await signIn('google', { callbackUrl: '/dashboard' })
+  }
+
+  const handleDemoSignIn = async () => {
+    setLoadingProvider('demo')
+    await signIn('demo', { callbackUrl: '/dashboard' })
   }
 
   return (
@@ -31,6 +40,37 @@ export default function SignInPage() {
           {t('signInPrompt')}
         </p>
 
+        {DEMO_ENABLED && (
+          <div className="mb-4">
+            <button
+              onClick={handleDemoSignIn}
+              disabled={isLoading}
+              className={cn(
+                'flex w-full items-center justify-center gap-2.5 rounded-lg bg-gradient-to-l from-[#142B45] to-[#286B91] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all',
+                'hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-(--fcps-primary) focus:ring-offset-2',
+                isLoading && 'opacity-70 cursor-not-allowed'
+              )}
+            >
+              {loadingProvider === 'demo' ? (
+                <div className="h-5 w-5 animate-spin rounded-full border-2 border-white/40 border-t-white" />
+              ) : (
+                <>
+                  <Eye className="h-4 w-4 text-[#F29D49]" />
+                  <span>{t('tryDemoViewer')}</span>
+                </>
+              )}
+            </button>
+            <p className="mt-2 text-xs text-(--fcps-gray-text)">
+              {t('demoViewerHint')}
+            </p>
+            <div className="my-5 flex items-center gap-3 text-xs text-gray-400">
+              <span className="h-px flex-1 bg-gray-200" />
+              <span>{t('orDivider')}</span>
+              <span className="h-px flex-1 bg-gray-200" />
+            </div>
+          </div>
+        )}
+
         <button
           onClick={handleGoogleSignIn}
           disabled={isLoading}
@@ -40,7 +80,7 @@ export default function SignInPage() {
             isLoading && "opacity-70 cursor-not-allowed"
           )}
         >
-          {isLoading ? (
+          {loadingProvider === 'google' ? (
             <div className="h-5 w-5 animate-spin rounded-full border-2 border-gray-300 border-t-(--fcps-primary)" />
           ) : (
             <>
