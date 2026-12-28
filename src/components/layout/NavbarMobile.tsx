@@ -32,10 +32,13 @@ export function NavbarMobile({ navItems = [] }: { navItems?: SiteNavItem[] }) {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
           <div className="flex h-9 w-9 items-center justify-center rounded-full bg-white overflow-hidden border border-(--fcps-bg-soft) shadow-sm">
-            <img src="/images/logo.png" alt="Logo" width={36} height={36} className="object-cover" />
+            <img src="/images/logo.svg" alt="OFOQ Academy" width={36} height={36} className="object-contain" />
           </div>
           <span className="text-sm font-bold text-(--fcps-primary-dark) whitespace-nowrap">
             {t('societyNameShort')}
+          </span>
+          <span className="rounded-full border border-(--fcps-accent)/40 bg-(--fcps-accent)/15 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[#9a520d]">
+            {t('demoBadge')}
           </span>
         </Link>
 
@@ -60,7 +63,7 @@ export function NavbarMobile({ navItems = [] }: { navItems?: SiteNavItem[] }) {
               <div className="flex items-center justify-between border-b px-4 py-4">
                 <div className="flex items-center gap-2">
                   <div className="flex h-9 w-9 items-center justify-center rounded-full bg-white overflow-hidden border border-(--fcps-bg-soft) shadow-sm">
-                    <img src="/images/logo.png" alt="Logo" width={36} height={36} className="object-contain" />
+                    <img src="/images/logo.svg" alt="OFOQ Academy" width={36} height={36} className="object-contain" />
                   </div>
                   <span className="text-sm font-bold text-(--fcps-primary-dark)">{t('menu')}</span>
                 </div>

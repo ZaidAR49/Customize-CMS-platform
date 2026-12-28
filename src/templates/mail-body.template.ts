@@ -1,10 +1,10 @@
-const BRAND_GREEN = "#2e7d32";
-const BRAND_GREEN_LIGHT = "#43a047";
-const BRAND_GREEN_BG = "#e8f5e9";
+const BRAND_GREEN = "#142B45";
+const BRAND_GREEN_LIGHT = "#286B91";
+const BRAND_GREEN_BG = "#f4f8fb";
 const BRAND_WHITE = "#ffffff";
-const TEXT_DARK = "#1b1b1b";
-const TEXT_MUTED = "#555555";
-const BORDER_COLOR = "#c8e6c9";
+const TEXT_DARK = "#1f2d3d";
+const TEXT_MUTED = "#5c6b7a";
+const BORDER_COLOR = "#c7e0ee";
 
 
 function emailWrapper(content: string): string {
@@ -50,7 +50,7 @@ function emailWrapper(content: string): string {
                 line-height: 64px;
                 font-size: 30px;
                 margin-bottom: 14px;
-              ">🌿</div>
+              ">↗</div>
               <h1 style="
                 margin: 0;
                 color: ${BRAND_WHITE};
@@ -58,12 +58,12 @@ function emailWrapper(content: string): string {
                 font-weight: 700;
                 letter-spacing: 0.3px;
                 line-height: 1.4;
-              ">جمعية حماية الأسرة والطفولة</h1>
+              ">أكاديمية أُفُق | OFOQ Academy</h1>
               <p style="
                 margin: 6px 0 0;
                 color: rgba(255,255,255,0.82);
                 font-size: 13px;
-              ">fcpsjo.org</p>
+              ">ofoq-academy.example</p>
             </td>
           </tr>
 
@@ -88,20 +88,20 @@ function emailWrapper(content: string): string {
               text-align: center;
             ">
               <p style="margin: 0 0 8px; color: rgba(255,255,255,0.85); font-size: 13px;">
-                جمعية حماية الأسرة والطفولة — إربد، المملكة الأردنية الهاشمية
+                أكاديمية أُفُق | OFOQ Academy — منصة تجريبية (Demo)
               </p>
               <p style="margin: 0; font-size: 12px; color: rgba(255,255,255,0.55);">
                 هذا البريد الإلكتروني مُرسَل تلقائيًا، يُرجى عدم الرد عليه مباشرةً.
               </p>
               <p style="margin: 10px 0 0;">
-                <a href="mailto:info@fcpsjo.org"
+                <a href="mailto:hello@ofoq-academy.example"
                   style="color: rgba(255,255,255,0.75); font-size: 12px; text-decoration: none;">
-                  info@fcpsjo.org
+                  hello@ofoq-academy.example
                 </a>
                 &nbsp;|&nbsp;
-                <a href="tel:+96220000000"
+                <a href="tel:+00000000000"
                   style="color: rgba(255,255,255,0.75); font-size: 12px; text-decoration: none;">
-                  +962 2 000 0000
+                  +000 00 000 0000
                 </a>
               </p>
             </td>
@@ -356,9 +356,9 @@ export function generateOtpEmail(otp: string): string {
 
     <p style="margin: 0; font-size: 13px; color: ${TEXT_MUTED}; text-align: center; line-height: 1.7;">
       هل تحتاج إلى مساعدة؟ تواصل معنا على
-      <a href="mailto:info@fcpsjo.org"
+      <a href="mailto:hello@ofoq-academy.example"
         style="color: ${BRAND_GREEN}; font-weight: 600; text-decoration: none;">
-        info@fcpsjo.org
+        hello@ofoq-academy.example
       </a>
     </p>
   `;
@@ -486,7 +486,7 @@ export function generateRoleAssignmentEmail(
       line-height: 1.4;
     ">
       تم تعيين دور جديد لحسابك على منصة
-      <span style="color: ${BRAND_GREEN};">جمعية حماية الأسرة والطفولة</span>
+      <span style="color: ${BRAND_GREEN};">أكاديمية أُفُق | OFOQ Academy</span>
     </h2>
 
     <!-- Role badge card -->
@@ -583,9 +583,9 @@ export function generateRoleAssignmentEmail(
       <p style="margin: 0; font-size: 13px; color: #0d47a1; line-height: 1.7;">
         ℹ️ إذا كنت تعتقد أن هذا التعيين تم بالخطأ أو لديك أي استفسار،
         يُرجى التواصل مع مدير النظام أو مراسلتنا على
-        <a href="mailto:info@fcpsjo.org"
+        <a href="mailto:hello@ofoq-academy.example"
           style="color: #0d47a1; font-weight: 700; text-decoration: underline;">
-          info@fcpsjo.org
+          hello@ofoq-academy.example
         </a>.
       </p>
     </div>
@@ -594,7 +594,7 @@ export function generateRoleAssignmentEmail(
     <table role="presentation" cellspacing="0" cellpadding="0" border="0">
       <tr>
         <td style="border-radius: 8px; background: ${BRAND_GREEN_LIGHT};">
-          <a href="https://fcpsjo.org/dashboard"
+          <a href="https://ofoq-academy.example/dashboard"
             style="
               display: inline-block;
               padding: 13px 32px;

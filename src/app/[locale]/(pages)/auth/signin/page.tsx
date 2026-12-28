@@ -20,7 +20,7 @@ export default function SignInPage() {
       <div className="w-full max-w-md bg-white p-8 rounded-2xl shadow-lg border border-(--fcps-bg-soft) text-center animate-in fade-in zoom-in-95 duration-500">
         <div className="flex justify-center mb-6">
           <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white overflow-hidden border border-(--fcps-bg-soft) shadow-md">
-            <img src="/images/logo.png" alt="Logo" width={64} height={64} className="object-contain" />
+            <img src="/images/logo.svg" alt="OFOQ Academy" width={64} height={64} className="object-contain" />
           </div>
         </div>
         

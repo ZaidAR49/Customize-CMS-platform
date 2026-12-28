@@ -11,8 +11,7 @@ export async function POST(req: NextRequest) {
   const path = body.path ?? '/'
   const tag = body.tag
 
-  // @ts-ignore
-  if (tag) revalidateTag(tag as string)
+  if (tag) revalidateTag(tag as string, { expire: 0 })
   else revalidatePath(path as string, 'page')
 
   return NextResponse.json({ revalidated: true, path, tag, now: Date.now() })

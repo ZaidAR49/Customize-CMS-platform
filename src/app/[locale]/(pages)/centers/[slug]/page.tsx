@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation'
 import { postsService } from '@/lib/services/posts.service'
-import { preparePostHtml } from '@/lib/post-html'
+import { preparePostHtml, stripMarkdown } from '@/lib/post-html'
 import type { Metadata } from 'next'
 import { getLocale } from 'next-intl/server'
 
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const locale = await getLocale()
   const title = locale === 'ar' ? center.title : (center.title_en || center.title)
   const description = locale === 'ar' ? center.descripcion : (center.descripcion_en || center.descripcion)
-  return { title, description: description ?? '' }
+  return { title, description: stripMarkdown(description).slice(0, 160) }
 }
 
 export default async function CenterPage({ params }: { params: Promise<{ slug: string }> }) {

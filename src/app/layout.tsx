@@ -16,10 +16,10 @@ const cairo = Cairo({
 
 export const metadata: Metadata = {
   title: {
-    default: 'جمعية حماية الأسرة والطفولة',
-    template: '%s | جمعية حماية الأسرة والطفولة',
+    default: 'أكاديمية أُفُق | OFOQ Academy',
+    template: '%s | OFOQ Academy',
   },
-  description: 'الطفولة والبراءة والامل بالبقاء — إربد، الأردن',
+  description: 'وسّع معرفتك، واصنع مستقبلك — Expand Your Knowledge. Shape Your Future.',
 }
 
 import { postsService } from '@/lib/services/posts.service'

@@ -1,7 +1,7 @@
 <wizard-report>
 # PostHog post-wizard report
 
-The wizard has completed a deep integration of PostHog into the جمعية حماية الأسرة والطفولة CMS. The integration covers both client-side and server-side tracking, user identification, a reverse proxy for reliable event ingestion, and a pre-built analytics dashboard.
+The wizard has completed a deep integration of PostHog into the OFOQ Academy CMS. The integration covers both client-side and server-side tracking, user identification, a reverse proxy for reliable event ingestion, and a pre-built analytics dashboard.
 
 ## What was set up
 
@@ -24,8 +24,8 @@ The wizard has completed a deep integration of PostHog into the جمعية حم�
 
 We've built an analytics dashboard and five insights to monitor user behaviour and editorial activity based on the events above:
 
-- [Analytics basics (wizard) — Dashboard](https://eu.posthog.com/project/199589/dashboard/740974)
-- [Public engagement over time](https://eu.posthog.com/project/199589/insights/FfMt5kAE) — post likes, comments, and contact form submissions per day
+- Analytics dashboard (replace with your own PostHog project dashboard URL)
+- Public engagement over time insight — post likes, comments, and contact form submissions per day
 
 ### Agent skill
 

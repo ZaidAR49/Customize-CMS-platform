@@ -60,7 +60,7 @@ export default function ContactClient({ org }: ContactClientProps) {
     setTimeout(() => setSubmitted(false), 4000)
   }
 
-  const defaultAddress = locale === 'ar' ? 'إربد، المملكة الأردنية الهاشمية' : 'Irbid, Hashemite Kingdom of Jordan'
+  const defaultAddress = t('info.defaultAddress')
   const address = locale === 'ar' 
     ? ((org?.metadata as Record<string, string>)?.address_ar || defaultAddress)
     : ((org?.metadata as Record<string, string>)?.address_en || defaultAddress)
@@ -68,7 +68,7 @@ export default function ContactClient({ org }: ContactClientProps) {
   return (
     <div>
       {/* Hero Banner */}
-      <section className="relative bg-gradient-to-l from-[#1b5e20] via-[#2e7d32] to-[#00695c] py-20">
+      <section className="relative bg-gradient-to-l from-[#142B45] via-[#1E4A6E] to-[#286B91] py-20">
         <div className="absolute inset-0 opacity-[0.03]" style={{
           backgroundImage: 'radial-gradient(circle, white 1px, transparent 1px)',
           backgroundSize: '30px 30px'

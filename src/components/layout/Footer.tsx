@@ -31,7 +31,7 @@ export async function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-white overflow-hidden border border-(--fcps-bg-soft) shadow-sm">
-                <img src="/images/logo.png" alt="Logo" width={40} height={40} className="object-contain" />
+                <img src="/images/logo.svg" alt="OFOQ Academy" width={40} height={40} className="object-contain" />
               </div>
               <h3 className="text-lg font-bold">{locale === 'ar' ? org?.name_ar : (org?.name_en || org?.name_ar)}</h3>
             </div>
@@ -80,7 +80,7 @@ export async function Footer() {
                 <MapPin className="h-4 w-4 text-(--fcps-primary-light)" />
                 {(org?.metadata as Record<string, string>)?.[locale === 'ar' ? 'address_ar' : 'address_en'] || 
                  (org?.metadata as Record<string, string>)?.address_ar || 
-                 (locale === 'ar' ? 'إربد، المملكة الأردنية الهاشمية' : 'Irbid, Hashemite Kingdom of Jordan')}
+                 t('defaultAddress')}
               </div>
             </div>
 

@@ -8,7 +8,7 @@ import { Textarea } from '@/components/ui/textarea'
 import { toast } from 'sonner'
 import { useTranslations } from 'next-intl'
 
-const STORAGE_KEY = 'fcps-comment-draft'
+const STORAGE_KEY = 'ofoq-comment-draft'
 
 interface PostCommentFormProps {
   postId: string

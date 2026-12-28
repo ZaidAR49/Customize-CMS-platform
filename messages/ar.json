@@ -6,99 +6,100 @@
   },
   "homePage": {
     "heroSlider": {
-      "slide1Title": "مقتطفات من نشاطاتنا",
-      "slide1Subtitle": "جمعية حماية الأسرة والطفولة تعمل على حماية ودعم الأسر والأطفال في إربد.",
-      "slide2Title": "نحو طفولة آمنة",
-      "slide2Subtitle": "نسعى لتوفير بيئة آمنة ومحفزة لنمو الأطفال وحمايتهم من جميع أشكال العنف.",
-      "slide3Title": "معاً من أجل مجتمع أفضل",
-      "slide3Subtitle": "نؤمن بأن التعاون المجتمعي هو الأساس لبناء مستقبل مشرق لأطفالنا وأسرنا.",
+      "slide1Title": "أكاديمية أُفُق | OFOQ Academy",
+      "slide1Subtitle": "وسّع معرفتك، واصنع مستقبلك — برامج تدريبية متخصصة في التكنولوجيا والأعمال واللغات والتصميم.",
+      "slide2Title": "تعلّم عملي يصنع الفارق",
+      "slide2Subtitle": "ورش عمل تطبيقية ومدربون متخصصون لمساعدة الطلاب والخريجين والمهنيين على التميّز في سوق العمل.",
+      "slide3Title": "نحو تعلّم مستمر ومستقبل واعد",
+      "slide3Subtitle": "نقدّم تجربة تعليمية حديثة ومتاحة ومُلهمة تلبي طموحاتك المهنية.",
       "learnAboutUs": "تعرف علينا",
       "contactUs": "تواصل معنا",
-      "sliderTitle": "مقتطفات من نشاطاتنا"
+      "sliderTitle": "أكاديمية أُفُق"
     },
     "targetSectors": {
-      "title": "القطاعات المستهدفة",
-      "subtitle": "نعمل على خدمة مختلف شرائح المجتمع من خلال برامج متخصصة.",
-      "womenSector": {
-        "title": "قطاع المرأة",
-        "economicEmpowerment": "التمكين الاقتصادي للمرأة",
-        "literacyPrograms": "برامج محو الأمية",
-        "psychoSocialSupport": "الدعم النفسي والاجتماعي",
-        "legalAwareness": "التوعية القانونية والحقوقية",
-        "vocationalRehab": "التأهيل المهني والتدريب"
+      "title": "المجالات التعليمية",
+      "subtitle": "برامج تدريبية متخصصة تساعدك على تطوير مهاراتك والاستعداد لمتطلبات سوق العمل المتجددة.",
+      "techSector": {
+        "title": "التكنولوجيا والبرمجة",
+        "webDevelopment": "تطوير الويب والتطبيقات الحديثة",
+        "dataAndAi": "تحليل البيانات والذكاء الاصطناعي",
+        "cloudDevops": "الحوسبة السحابية وأمن المعلومات"
       },
-      "childhoodSector": {
-        "title": "قطاع الطفولة",
-        "protectionFromViolence": "حماية الأطفال من العنف والإساءة",
-        "educationalPrograms": "برامج تعليمية وترفيهية",
-        "healthCare": "الرعاية الصحية والنفسية"
+      "businessSector": {
+        "title": "الأعمال والإدارة",
+        "projectManagement": "إدارة المشاريع الاحترافية",
+        "digitalMarketing": "التسويق الرقمي ونمو الأعمال",
+        "leadershipStrategy": "القيادة والتخطيط الاستراتيجي"
       },
-      "youthSector": {
-        "title": "قطاع الشباب",
-        "leadershipSkills": "تنمية المهارات القيادية",
-        "vocationalTraining": "برامج التدريب المهني والتقني"
+      "languagesSector": {
+        "title": "اللغات والتواصل",
+        "businessEnglish": "اللغة الإنجليزية للأعمال",
+        "publicSpeaking": "مهارات الإلقاء والتواصل الفعّال",
+        "professionalWriting": "الكتابة المهنية وإعداد التقارير"
       },
-      "elderlySector": {
-        "title": "قطاع كبار السن",
-        "comprehensiveSupport": "تقديم الدعم والرعاية الشاملة لكبار السن وتلبية احتياجاتهم الاجتماعية والنفسية والصحية."
+      "designSector": {
+        "title": "التصميم والإبداع",
+        "uiUxDesign": "تصميم تجربة وواجهة المستخدم",
+        "brandIdentity": "بناء الهوية البصرية والتصميم الجرافيكي",
+        "motionGraphics": "الموشن جرافيك وصناعة المحتوى"
       }
     },
     "missionVision": {
       "title": "رسالتنا ورؤيتنا",
-      "subtitle": "نعمل بإخلاص لتحقيق أهدافنا في خدمة المجتمع.",
+      "subtitle": "نلتزم بتقديم تعليم نوعي وتدريب عملي يصنع أثراً حقيقياً.",
       "mission": {
         "title": "رسالتنا",
-        "content": "تقديم يد العون والمساعدة لكافة الفئات المستهدفة من خلال برامج مبنية على أسس علمية بهدف مساعدتها على تجاوز ظروفها والاندماج في المجتمع."
+        "content": "تمكين الأفراد بالمعرفة التطبيقية والمهارات المهنية التي تفتح أمامهم آفاقاً جديدة للنمو والنجاح."
       },
       "vision": {
         "title": "رؤيتنا",
-        "content": "نحو طفولة آمنة ومجتمع خالٍ من العنف."
+        "content": "أن نكون وجهة تعليمية رائدة تلهم الابتكار وتعزز التعلم المستمر وتُعدّ الأفراد لمستقبل واعد."
       }
     },
     "statsCounter": {
       "title": "إنجازاتنا بالأرقام",
-      "families": "أسرة",
-      "children": "طفل",
-      "women": "من النساء",
-      "activities": "نشاط"
+      "courses": "دورة تدريبية",
+      "graduates": "خريج ومتدرب",
+      "instructors": "مدرب متخصص",
+      "workshops": "ورشة عمل تطبيقية"
     },
     "latestNews": {
-      "title": "آخر الأخبار والنشاطات",
-      "subtitle": "تابع أحدث أخبارنا ونشاطاتنا في خدمة المجتمع.",
+      "title": "آخر الأخبار والفعاليات",
+      "subtitle": "تابع أحدث البرامج وورش العمل وأخبار الأكاديمية.",
       "viewAllNews": "عرض جميع الأخبار"
     }
   },
   "aboutPage": {
-    "metaTitle": "عن الجمعية",
+    "metaTitle": "عن الأكاديمية",
     "hero": {
-      "title": "عن الجمعية",
-      "tagline": "الطفولة والبراءة والامل بالبقاء"
+      "title": "عن الأكاديمية",
+      "tagline": "وسّع معرفتك، واصنع مستقبلك."
     },
     "history": {
       "foundedIn": "تأسست عام",
-      "name": "جمعية حماية الأسرة والطفولة",
-      "description": "جمعية حماية الأسرة والطفولة في إربد تأسست عام 1992 وتعمل على حماية الأسرة والطفولة من خلال مجموعة متكاملة من البرامج والمشاريع. تسعى الجمعية إلى تقديم خدمات متنوعة تشمل الرعاية الاجتماعية والنفسية والتدريب المهني والتمكين الاقتصادي للفئات الأكثر احتياجاً."
+      "name": "أكاديمية أُفُق | OFOQ Academy",
+      "description": "أكاديمية أُفُق هي مؤسسة تعليمية وتدريبية حديثة تهدف إلى تمكين الأفراد من خلال التعليم النوعي والتدريب العملي والتطوير المستمر للمهارات.\nتقدم الأكاديمية برامج تدريبية متخصصة في مجالات التكنولوجيا والأعمال والإدارة واللغات والإبداع، لمساعدة الطلاب والخريجين والمهنيين على تطوير قدراتهم والاستعداد لمتطلبات سوق العمل المتجددة.\nومن خلال مدربين متخصصين وورش عمل تطبيقية وأساليب تعليم مبتكرة، تسعى أكاديمية أُفُق إلى جعل التعلم تجربة متاحة وملهمة وذات أثر حقيقي."
     },
     "missionVision": {
       "title": "رسالتنا ورؤيتنا",
       "mission": {
         "title": "رسالتنا",
-        "content": "تقديم يد العون والمساعدة لكافة الفئات المستهدفة من خلال برامج مبنية على أسس علمية بهدف مساعدتها على تجاوز ظروفها والاندماج في المجتمع."
+        "content": "تمكين الأفراد بالمعرفة التطبيقية والمهارات المهنية التي تفتح أمامهم آفاقاً جديدة للنمو والنجاح."
       },
       "vision": {
         "title": "رؤيتنا",
-        "content": "نحو طفولة آمنة ومجتمع خالٍ من العنف."
+        "content": "أن نكون وجهة تعليمية رائدة تلهم الابتكار وتعزز التعلم المستمر وتُعدّ الأفراد لمستقبل واعد."
       }
     },
     "stats": {
-      "families": "أسرة",
-      "children": "طفل",
-      "women": "من النساء",
-      "activities": "نشاط"
+      "courses": "دورة تدريبية",
+      "graduates": "خريج ومتدرب",
+      "instructors": "مدرب متخصص",
+      "workshops": "ورشة عمل تطبيقية"
     },
     "contactInfo": {
       "title": "معلومات التواصل",
-      "address": "إربد، المملكة الأردنية الهاشمية"
+      "address": "المقر الرئيسي (نسخة تجريبية) — حضوري وعن بُعد"
     }
   },
   "contactPage": {
@@ -112,7 +113,8 @@
       "description": "يمكنكم التواصل معنا عبر أي من الوسائل التالية أو من خلال تعبئة نموذج التواصل.",
       "phone": "الهاتف",
       "email": "البريد الإلكتروني",
-      "address": "العنوان"
+      "address": "العنوان",
+      "defaultAddress": "المقر الرئيسي (نسخة تجريبية) — حضوري وعن بُعد"
     },
     "form": {
       "title": "أرسل رسالة",
@@ -144,14 +146,15 @@
   },
   "nav": {
     "home": "الرئيسية",
-    "centers": "مراكز الجمعية",
-    "programs": "البرامج والمشاريع",
-    "news": "نشاطات وأخبار",
-    "about": "عن الجمعية",
+    "centers": "مراكز التدريب",
+    "programs": "البرامج والدورات",
+    "news": "الأخبار والفعاليات",
+    "about": "عن الأكاديمية",
     "contact": "اتصل بنا",
     "dashboard": "لوحة التحكم",
-    "societyName": "جمعية حماية الأسرة والطفولة",
-    "societyNameShort": "حماية الأسرة والطفولة",
+    "societyName": "أكاديمية أُفُق",
+    "societyNameShort": "أُفُق",
+    "demoBadge": "تجريبي",
     "menu": "القائمة",
     "mainMenu": "القائمة الرئيسية"
   },
@@ -162,7 +165,8 @@
     "phone": "الهاتف",
     "email": "البريد الإلكتروني",
     "address": "العنوان",
-    "allRightsReserved": "جميع الحقوق محفوظة."
+    "defaultAddress": "المقر الرئيسي (نسخة تجريبية) — حضوري وعن بُعد",
+    "allRightsReserved": "جميع الحقوق محفوظة — نسخة عرض تجريبية."
   },
   "newsPage": {
     "metaTitle": "الأخبار والنشاطات",
@@ -183,7 +187,7 @@
     "like": "إعجاب",
     "breadcrumbs": {
       "home": "الرئيسية",
-      "news": "نشاطات وأخبار الجمعية",
+      "news": "الأخبار والفعاليات",
       "tags": "الوسوم:"
     },
     "sidebar": {
@@ -217,7 +221,7 @@
     "welcomeBack": "مرحباً بك مجدداً",
     "signInPrompt": "الرجاء تسجيل الدخول للوصول إلى لوحة التحكم",
     "continueWithGoogle": "المتابعة باستخدام Google",
-    "adminsOnly": "هذه الصفحة مخصصة فقط للمشرفين والمحررين في الجمعية",
+    "adminsOnly": "هذه الصفحة مخصصة فقط للمشرفين والمحررين في الأكاديمية",
     "unauthorized": {
       "title": "عذراً، غير مصرح لك بالدخول",
       "description": "حسابك لا يملك الصلاحيات اللازمة (مشرف أو محرر) للوصول إلى لوحة التحكم. يرجى التواصل مع الإدارة إذا كنت تعتقد أن هذا خطأ.",
@@ -233,20 +237,25 @@
     "goodMorning": "صباح الخير",
     "goodEvening": "مساء الخير",
     "howCanIHelp": "كيف يمكنني مساعدتك؟",
-    "liveChat": "المحادثة المباشرة",
-    "subtitle": "تحدث معنا لأي استفسار",
+    "liveChat": "المساعد التجريبي",
+    "subtitle": "وضع العرض التجريبي (محاكاة بدون خادم)",
+    "demoBadge": "تجريبي",
     "startConversation": "ابدأ المحادثة",
     "inputPlaceholder": "اكتب رسالتك هنا...",
+    "send": "إرسال",
+    "reset": "إعادة تعيين المحادثة",
     "close": "إغلاق",
-    "suggestedFaq": "الأسئلة الشائعة المقترحة:",
-    "maxLimitReached": "⚠️ لقد وصلت إلى الحد الأقصى من الرسائل (10). يرجى تحديث الصفحة لبدء محادثة جديدة.",
+    "suggestedFaq": "جرّب إرسال:",
+    "maxLimitReached": "⚠️ لقد وصلت إلى الحد الأقصى من الرسائل (10). يمكنك إعادة تعيين المحادثة للبدء من جديد.",
+    "greetingReply": "أهلاً بك في أكاديمية أُفُق! هذه نسخة تجريبية من المساعد الذكي — جرّب إرسال رسالة أخرى لترى كيف يعمل.",
+    "demoFallbackReply": "هذا مجرد عرض تجريبي (Demo)، لذا المساعد الذكي يعمل حالياً بوضع المحاكاة ولا يرد إلا على التحيات (مرحباً / Hi / Hello). في النسخة الكاملة يتصل بـ n8n وقاعدة بيانات حقيقية.",
     "faq": {
-      "location": "أين يقع مقر الجمعية؟",
-      "locationLabel": "📍 أين يقع مقر الجمعية؟",
-      "donate": "كيف يمكنني التبرع للجمعية؟",
-      "donateLabel": "❤️ كيف يمكنني التبرع؟",
-      "about": "أخبرني عن الجمعية ونشاطاتها",
-      "aboutLabel": "ℹ️ أخبرني عن الجمعية"
+      "hello": "مرحباً",
+      "helloLabel": "👋 مرحباً",
+      "hi": "Hi",
+      "hiLabel": "👋 Hi",
+      "programs": "ما البرامج والدورات التدريبية المتاحة؟",
+      "programsLabel": "📚 البرامج المتاحة"
     }
   },
   "dashboardNav": {
@@ -258,11 +267,11 @@
     "users": "المستخدمون",
     "statistics": "الإحصائيات",
     "categories": "التصنيفات",
-    "settings": "معلومات المنظمة",
+    "settings": "معلومات الأكاديمية",
     "comments": "التعليقات",
     "dataManagement": "إدارة البيانات",
-    "programs": "البرامج والمشاريع",
-    "centers": "مراكز الجمعية",
+    "programs": "البرامج والدورات",
+    "centers": "مراكز التدريب",
     "viewSite": "عرض الموقع",
     "logoTitle": "الصفحة الرئيسية",
     "logoAlt": "الشعار — الصفحة الرئيسية",
@@ -316,16 +325,16 @@
   },
   "dashboardCenters": {
     "title": "المراكز",
-    "titleManagement": "إدارة مراكز الجمعية",
+    "titleManagement": "إدارة مراكز التدريب",
     "badgeSingle": "مركز",
     "badgePlural": "مراكز",
     "addCenter": "إضافة مركز",
     "addNewCenter": "إضافة مركز جديد",
-    "newDescription": "أدخل تفاصيل مركز الجمعية.",
+    "newDescription": "أدخل تفاصيل مركز التدريب.",
     "editCenter": "تعديل مركز",
     "editTitle": "تعديل بيانات المركز",
-    "editDescription": "تحديث تفاصيل مركز الجمعية.",
-    "returnToCenters": "العودة إلى مراكز الجمعية",
+    "editDescription": "تحديث تفاصيل مركز التدريب.",
+    "returnToCenters": "العودة إلى مراكز التدريب",
     "deleteCenter": "حذف مركز",
     "confirmDelete": "هل أنت متأكد من حذف هذا المركز؟",
     "tableHeaders": {
@@ -536,7 +545,7 @@
       "noCategory": "بدون تصنيف",
       "tags": "الوسوم (Tags)",
       "tagsDesc": "أدخل الوسوم للمقال. اضغط على زر Enter أو أضف فاصلة (، أو ,) لإضافة الوسم.",
-      "tagsPlaceholder": "مثال: نشاطات، أيتام، إنجازات...",
+      "tagsPlaceholder": "مثال: برمجة، تصميم، ورش عمل...",
       "tagsAdd": "إضافة وسم...",
       "removeTag": "إزالة الوسم {tag}",
       "tagsEn": "الوسوم الإنجليزية (English Tags)",
@@ -633,19 +642,19 @@
       "createBtn": "إنشاء السجل",
       "saveBtn": "حفظ",
       "lastUpdatedBy": "آخر تحديث بواسطة",
-      "placeholderNameAr": "مثال: جمعية حماية الأسرة والطفولة",
-      "placeholderNameEn": "Example: Family and Childhood Protection Society",
-      "placeholderYear": "مثال: 1990",
-      "placeholderTaglineAr": "عبارة ترويجية أو شعار قصير...",
-      "placeholderTaglineEn": "Short tagline or promotional phrase...",
-      "placeholderAboutAr": "نبذة تعريفية شاملة عن المنظمة، أهدافها، وتاريخها...",
-      "placeholderAboutEn": "Comprehensive overview of the organization, its goals, and history...",
-      "placeholderMissionAr": "رسالة المنظمة التي تسعى لتحقيقها في المجتمع...",
-      "placeholderMissionEn": "The organization's mission in society...",
-      "placeholderVisionAr": "الرؤية المستقبلية والغاية الكبرى للمنظمة...",
-      "placeholderVisionEn": "The future vision and ultimate goal of the organization...",
-      "placeholderPhone": "مثال: +962790000000",
-      "placeholderEmail": "مثال: info@example.com",
+      "placeholderNameAr": "مثال: أكاديمية أُفُق",
+      "placeholderNameEn": "Example: OFOQ Academy",
+      "placeholderYear": "مثال: 2020",
+      "placeholderTaglineAr": "مثال: وسّع معرفتك، واصنع مستقبلك.",
+      "placeholderTaglineEn": "Example: Expand Your Knowledge. Shape Your Future.",
+      "placeholderAboutAr": "نبذة تعريفية شاملة عن الأكاديمية وبرامجها وأهدافها...",
+      "placeholderAboutEn": "Comprehensive overview of the academy, its programs, and goals...",
+      "placeholderMissionAr": "رسالة الأكاديمية في تمكين المتعلمين...",
+      "placeholderMissionEn": "The academy's mission to empower learners...",
+      "placeholderVisionAr": "الرؤية المستقبلية والغاية الكبرى للأكاديمية...",
+      "placeholderVisionEn": "The future vision and ultimate goal of the academy...",
+      "placeholderPhone": "مثال: +000 00 000 0000",
+      "placeholderEmail": "مثال: hello@ofoq-academy.example",
       "placeholderMetaKey": "مثال: tax_number (لغة إنجليزية فقط)",
       "placeholderMetaVal": "نص عادي أو قائمة قيم مثل: [\"أ\", \"ب\"]"
     }
@@ -727,11 +736,11 @@
     "dialogAddTitle": "إضافة إحصائية",
     "lastUpdatedBy": "آخر تحديث بواسطة",
     "keyField": "المفتاح (باللغة الإنجليزية، فريد)",
-    "keyPlaceholder": "مثال: families_served",
+    "keyPlaceholder": "مثال: graduates",
     "labelArField": "العنوان (بالعربية)",
-    "labelArPlaceholder": "مثال: العائلات المستفيدة",
+    "labelArPlaceholder": "مثال: خريج ومتدرب",
     "labelEnField": "العنوان (بالإنجليزية)",
-    "labelEnPlaceholder": "Example: Beneficiary Families",
+    "labelEnPlaceholder": "Example: Graduates",
     "valueField": "القيمة",
     "valuePlaceholder": "مثال: +1000 أو 50",
     "orderField": "الترتيب",

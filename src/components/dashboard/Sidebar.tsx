@@ -47,7 +47,7 @@ export function Sidebar() {
           className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-(--fcps-bg-soft) bg-white shadow-sm transition-opacity hover:opacity-90"
           title={t('logoTitle')}
         >
-          <img src="/images/logo.png" alt={t('logoAlt')} width={40} height={40} className="object-contain" />
+          <img src="/images/logo.svg" alt={t('logoAlt')} width={40} height={40} className="object-contain" />
         </Link>
         <div>
           <h2 className="text-sm font-bold text-(--fcps-dark)">{t('headerTitle')}</h2>

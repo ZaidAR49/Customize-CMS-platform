@@ -23,19 +23,19 @@ export function HeroSlider({ slides = [] }: HeroSliderProps) {
       id: 1,
       title: t('slide1Title'),
       subtitle: t('slide1Subtitle'),
-      gradient: 'from-[#1b5e20] via-[#2e7d32] to-[#00695c]',
+      gradient: 'from-[#142B45] via-[#1E4A6E] to-[#286B91]',
     },
     {
       id: 2,
       title: t('slide2Title'),
       subtitle: t('slide2Subtitle'),
-      gradient: 'from-[#00695c] via-[#00838f] to-[#0277bd]',
+      gradient: 'from-[#142B45] via-[#286B91] to-[#3A8AB8]',
     },
     {
       id: 3,
       title: t('slide3Title'),
       subtitle: t('slide3Subtitle'),
-      gradient: 'from-[#0277bd] via-[#1565c0] to-[#2e7d32]',
+      gradient: 'from-[#1A3B5C] via-[#286B91] to-[#F29D49]',
     },
   ]
 

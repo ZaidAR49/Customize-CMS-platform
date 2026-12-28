@@ -9,7 +9,7 @@ import {
 } from '@/templates/mail-body.template';
 
 const ROLE_ASSIGNMENT_SUBJECT =
-  'تم تعيين دور جديد لحسابك على منصة جمعية حماية الأسرة والطفولة';
+  'تم تعيين دور جديد لحسابك على منصة أكاديمية أُفُق | OFOQ Academy';
 
 export async function sendMails(
   userEMAIL: string | undefined,

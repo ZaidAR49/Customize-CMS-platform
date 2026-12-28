@@ -70,10 +70,13 @@ export function Navbar({ programs = [], centers = [] }: { programs?: Post[], cen
         {/* Logo + Name */}
         <Link href="/" className="flex items-center gap-3 group ">
           <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white transition-transform group-hover:scale-105 overflow-hidden border border-(--fcps-bg-soft) shadow-sm">
-            <img src="/images/logo.png" alt="Logo" width={48} height={48} className="object-contain" />
+            <img src="/images/logo.svg" alt="OFOQ Academy" width={48} height={48} className="object-contain" />
           </div>
-          <span className="  text-lg xl:text-xl font-bold text-(--fcps-primary-dark) whitespace-nowrap">
+          <span className="text-lg xl:text-xl font-bold text-(--fcps-primary-dark) whitespace-nowrap">
             {t('societyName')}
+          </span>
+          <span className="rounded-full border border-(--fcps-accent)/40 bg-(--fcps-accent)/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#9a520d]">
+            {t('demoBadge')}
           </span>
         </Link>
 

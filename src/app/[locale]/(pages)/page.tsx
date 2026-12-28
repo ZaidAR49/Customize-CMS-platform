@@ -39,12 +39,12 @@ export default async function HomePage() {
   const heroSlides = parseHeroSlides(org?.metadata, locale)
   const latestPosts = allPosts.slice(0, 3)
 
-  const stats = {
-    families: parseInt(statsRows.find(s => s.key === 'families')?.value || '0', 10),
-    children: parseInt(statsRows.find(s => s.key === 'children')?.value || '0', 10),
-    women: parseInt(statsRows.find(s => s.key === 'women')?.value || '0', 10),
-    activities: parseInt(statsRows.find(s => s.key === 'activities')?.value || '0', 10),
-  }
+  const statsItems = statsRows.slice(0, 4).map((s) => ({
+    key: s.key,
+    label: locale === 'ar' ? s.label_ar : (s.label_en || s.label_ar),
+    value: parseInt(String(s.value || '0').replace(/[^\d]/g, ''), 10) || 0,
+    icon: s.icon,
+  }))
 
   const orgMission = locale === 'ar' ? org?.mission_ar : org?.mission_en
   const orgVision = locale === 'ar' ? org?.vision_ar : org?.vision_en
@@ -54,7 +54,7 @@ export default async function HomePage() {
       <HeroSlider slides={heroSlides} />
       <TargetSectors />
       <MissionVision mission={orgMission || ''} vision={orgVision || ''} />
-      <StatsCounter stats={stats} />
+      <StatsCounter stats={statsItems} />
       <LatestNews posts={latestPosts} />
     </>
   )

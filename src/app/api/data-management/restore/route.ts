@@ -2,6 +2,7 @@ import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth'
 import supabase from '@/lib/supabase'
 import { NextResponse } from 'next/server'
+import { revalidatePath, revalidateTag } from 'next/cache'
 
 /** Tables present in a backup file. */
 const VALID_TABLES = [
@@ -177,6 +178,20 @@ export async function POST(request: Request) {
       if (error) results[table].error = error.message
     }
   }
+
+  const tagsToInvalidate = [
+    'organization',
+    'organization_stats',
+    'categories',
+    'posts',
+    'post-slug',
+    'comments',
+    'comments-counts',
+  ]
+  for (const tag of tagsToInvalidate) {
+    revalidateTag(tag, { expire: 0 })
+  }
+  revalidatePath('/', 'layout')
 
   const failedTables = Object.entries(results)
     .filter(([, v]) => v.error)
